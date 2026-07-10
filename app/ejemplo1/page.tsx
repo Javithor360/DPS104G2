@@ -1,6 +1,6 @@
 import styles from "./page.module.css";
 
-const element: JSX.Element = (
+const element = (
   <>
     <h1>Hola, Mundo!</h1>
     <h2>Son las {new Date().toTimeString()}</h2>
